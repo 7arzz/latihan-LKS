@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Masuk — PintarMenabung</title>
+    <meta
+      name="description"
+      content="Template halaman login aplikasi PintarMenabung tanpa framework."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke formulir</a>
+
+    <main class="auth-page" id="konten">
+      <section class="auth-brand" aria-label="Tentang PintarMenabung">
+        <a
+          class="brand"
+          href="login.html"
+          aria-label="PintarMenabung, kembali ke halaman masuk"
+        >
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>PintarMenabung</span>
+        </a>
+
+        <div class="auth-copy">
+          <h1>Uang rapi.<br />Keputusan lebih tenang.</h1>
+          <p>
+            Catat pemasukan dan pengeluaran dari semua dompet dalam satu tempat.
+            Saldo selalu dihitung dari transaksi, bukan dikira-kira.
+          </p>
+          <ul class="auth-points">
+            <li>
+              <span aria-hidden="true">1</span>Kelola beberapa dompet dengan
+              mata uang berbeda.
+            </li>
+            <li>
+              <span aria-hidden="true">2</span>Lihat ke mana uang pergi lewat
+              laporan per kategori.
+            </li>
+            <li>
+              <span aria-hidden="true">3</span>Data hanya dapat diakses oleh
+              pemilik akun.
+            </li>
+          </ul>
+        </div>
+
+        <p class="auth-foot">
+          LKS Tingkat Kabupaten • Desember 2026 • Template HTML/CSS tanpa
+          framework
+        </p>
+      </section>
+
+      <section class="auth-panel" aria-labelledby="judul-masuk">
+        <div class="auth-card">
+          <h2 id="judul-masuk">Masuk ke akun</h2>
+          <p class="auth-sub">
+            Gunakan email dan password yang sudah terdaftar.
+          </p>
+
+          <form action="#" method="post" novalidate>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="nama@contoh.id"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="password">Password</label>
+              <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                placeholder="Minimal 6 karakter"
+                minlength="6"
+                required
+              />
+            </div>
+
+            <div class="checkbox-row">
+              <input id="ingat" name="ingat" type="checkbox" />
+              <label for="ingat">Ingat perangkat ini</label>
+            </div>
+
+            <button class="btn btn--primary btn--block" type="submit">
+              Masuk
+            </button>
+          </form>
+
+          <p class="auth-switch">
+            Belum punya akun? <a href="register.html">Daftar sekarang</a>
+          </p>
+          <p class="field-hint form-note">
+            Template statis: hubungkan formulir ke endpoint
+            <code>POST /api/auth/login</code> saat diimplementasikan.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

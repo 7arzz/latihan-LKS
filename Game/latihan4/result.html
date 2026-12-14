@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>result</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="result">
+      <p class="eyebrow">RONDE SELESAI</p>
+      <h1 class="title" id="judulHasil">Juara baru!</h1>
+      <p class="result-player">
+        Pemain: <strong class="namaPlayer">player</strong>
+      </p>
+
+      <div class="score-display">
+        <span class="score-number" id="skorAkhir">0</span>
+        <span class="score-unit">poin</span>
+      </div>
+
+      <p class="subtitle2" id="pesanHasil">
+        Skor tertinggi saat ini. Luar biasa!
+      </p>
+
+      <div class="row result-actions">
+        <button class="btn red" onclick="pindahPage('countdown.html')">
+          Main Lagi
+        </button>
+        <button class="btn white" onclick="pindahPage('leaderboard.html')">
+          Papan Peringkat
+        </button>
+      </div>
+
+      <a class="link-menu" href="index.html">Kembali ke Menu Utama</a>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pukul Tikus</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. LOGIN -->
+    <section id="page-login" class="page active">
+      <div class="panel login-panel">
+        <div class="logo" aria-hidden="true">
+          <div class="logo-mole">
+            <span class="ear l"></span><span class="ear r"></span>
+            <span class="face">
+              <span class="eye l"></span><span class="eye r"></span>
+              <span class="nose"></span><span class="tooth"></span>
+            </span>
+          </div>
+        </div>
+        <h1 class="title">Pukul Tikus</h1>
+        <p class="subtitle">Pukul sebanyak mungkin tikus dalam 1 menit.</p>
+        <form id="login-form" autocomplete="off">
+          <label for="player-name">Nama pemain</label>
+          <input
+            id="player-name"
+            type="text"
+            maxlength="12"
+            placeholder="Tulis namamu"
+            required
+          />
+          <p id="login-error" class="error" role="alert"></p>
+          <button type="submit" class="btn">Lanjut</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 2. PETUNJUK -->
+    <section id="page-help" class="page">
+      <div class="panel help-panel">
+        <h2 class="title small">Cara bermain</h2>
+        <p class="greeting">Halo, <strong id="help-name">Pemain</strong>!</p>
+        <ol class="steps">
+          <li>
+            <span class="step-icon i-pop"></span>
+            <p>Tikus muncul acak dari 9 lubang di papan.</p>
+          </li>
+          <li>
+            <span class="step-icon i-hit"></span>
+            <p>
+              Klik atau ketuk tikus untuk memukulnya. Setiap tikus yang kena
+              bernilai <strong>10 poin</strong>.
+            </p>
+          </li>
+          <li>
+            <span class="step-icon i-fast"></span>
+            <p>Makin lama, tikus muncul makin cepat dan makin banyak.</p>
+          </li>
+          <li>
+            <span class="step-icon i-time"></span>
+            <p>
+              Waktu bermain <strong>1 menit</strong>. Kumpulkan skor setinggi
+              mungkin untuk masuk papan peringkat.
+            </p>
+          </li>
+        </ol>
+        <div class="btn-row">
+          <button id="btn-back" class="btn ghost" type="button">
+            Ganti nama
+          </button>
+          <button id="btn-start" class="btn" type="button">Mulai main</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COUNTDOWN -->
+    <section id="page-countdown" class="page">
+      <div class="countdown-wrap">
+        <p class="countdown-label">Bersiap</p>
+        <div id="countdown-number" class="countdown-number">3</div>
+      </div>
+    </section>
+
+    <!-- 4. GAME + LEADERBOARD -->
+    <section id="page-game" class="page">
+      <div class="game-wrap">
+        <header class="hud">
+          <div class="hud-card">
+            <span class="hud-label">Pemain</span
+            ><strong id="hud-name">-</strong>
+          </div>
+          <div class="hud-card">
+            <span class="hud-label">Skor</span><strong id="hud-score">0</strong>
+          </div>
+          <div class="hud-card">
+            <span class="hud-label">Sisa waktu</span
+            ><strong id="hud-time">60</strong>
+          </div>
+          <div class="time-bar">
+            <div id="time-fill" class="time-fill"></div>
+          </div>
+        </header>
+
+        <main class="main">
+          <div class="board-area">
+            <div id="board" class="board" aria-label="Papan permainan"></div>
+
+            <div id="gameover" class="overlay" hidden>
+              <div class="overlay-card">
+                <h2 class="title small">Waktu habis!</h2>
+                <p class="final-label">Skor akhir</p>
+                <div id="final-score" class="final-score">0</div>
+                <p id="final-rank" class="final-rank"></p>
+                <div class="btn-row">
+                  <button id="btn-again" class="btn" type="button">
+                    Main lagi
+                  </button>
+                  <button id="btn-change" class="btn ghost" type="button">
+                    Ganti pemain
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="leaderboard">
+            <h2 class="lb-title">Papan peringkat</h2>
+            <ol id="lb-list" class="lb-list"></ol>
+            <p id="lb-empty" class="lb-empty">
+              Belum ada skor. Jadilah yang pertama!
+            </p>
+          </aside>
+        </main>
+      </div>
+    </section>
+
+    <!-- Palu (dibuat dari HTML + CSS) -->
+    <div id="hammer" class="hammer" aria-hidden="true">
+      <div class="hm">
+        <div class="handle"></div>
+        <div class="head"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

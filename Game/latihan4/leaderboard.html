@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Papan Peringkat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="leaderboard" class="leaderboard-section">
+      <a class="back-link" href="index.html">&larr; Menu Utama</a>
+
+      <p class="eyebrow">HALL OF FAME</p>
+      <h1 class="title leaderboard-title">Papan Peringkat</h1>
+      <p class="subtitle2">Delapan skor terbaik tersimpan di perangkat ini.</p>
+
+      <div class="leaderboard-list" id="daftarPeringkat"></div>
+
+      <div class="row result-actions">
+        <button class="btn red" onclick="pindahPage('player.html')">
+          Mainkan
+        </button>
+        <button class="btn white" onclick="hapusSemuaSkor()">
+          Hapus Semua Skor
+        </button>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>

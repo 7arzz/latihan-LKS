@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kunang Kunang & Bang Jago</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Kunang Kunang & Bang Jago</h1>
+
+<div id="loginBox">
+  <input id="username" placeholder="Username">
+  <button id="loginBtn">Start</button>
+</div>
+
+<div id="countdown" class="hidden">3</div>
+
+<div id="gameBox" class="hidden">
+  <div id="container">
+    <div id="grid"></div>
+    <div id="panel">
+      <h2>User: <span id="player"></span></h2>
+      <h3>Score: <span id="score">0</span></h3>
+      <h3> Leaderboard</h3>
+      <ul id="leaderboard"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+<script src="board.js"></script>
+<script src="pacman.js"></script>
+<script src="ghost.js"></script>
+<script src="leaderboard.js"></script>
+<script src="countdown.js"></script>
+
+</body>
+</html>

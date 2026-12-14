@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>latihan 2</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="login" class="page active">
+      <div class="card">
+        <div class="tikus login"></div>
+        <div class="header">
+          <h1>pukul tikus</h1>
+          <p style="font-size: 20px; color: #93613f">
+            pukul tikus sebanyak mungkin dalam 1 menit
+          </p>
+          <form action="">
+            <label for="input">Nama Pemain</label>
+            <input type="text" id="namaPlayer" required />
+          </form>
+          <button class="btn" onclick="login()">Lanjut</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="instruksi" class="page">
+      <div class="card instruksi">
+        <h1 style="margin: 0; padding: 0">Cara Bermain</h1>
+        <p style="font-size: 30px; margin-top: 0; padding: 0">
+          halo <span class="namaPlayer">nama</span>
+        </p>
+        <div class="row">
+          <div class="box">
+            <div class="lingkaran"></div>
+            <h3>Tikus muncul acak dari 9 lubang di papan.</h3>
+          </div>
+          <div class="box">
+            <div class="lingkaran"></div>
+            <h3>
+              Klik atau ketuk tikus untuk memukulnya. Setiap tikus yang kena
+              bernilai 10 poin.
+            </h3>
+          </div>
+          <div class="box">
+            <div class="lingkaran"></div>
+            <h3>Makin lama, tikus muncul makin cepat dan makin banyak.</h3>
+          </div>
+          <div class="box">
+            <div class="lingkaran"></div>
+            <h3>
+              Waktu bermain 1 menit. Kumpulkan skor setinggi mungkin untuk masuk
+              papan peringkat.
+            </h3>
+          </div>
+        </div>
+
+        <div class="rowbtn">
+          <button class="btn instruksi gantiNama">Ganti Nama</button>
+          <button class="btn instruksi">Mulai main</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

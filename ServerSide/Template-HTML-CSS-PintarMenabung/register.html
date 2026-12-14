@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daftar — PintarMenabung</title>
+    <meta
+      name="description"
+      content="Template halaman registrasi aplikasi PintarMenabung tanpa framework."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke formulir</a>
+
+    <main class="auth-page" id="konten">
+      <section class="auth-brand" aria-label="Tentang PintarMenabung">
+        <a
+          class="brand"
+          href="login.html"
+          aria-label="PintarMenabung, kembali ke halaman masuk"
+        >
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>PintarMenabung</span>
+        </a>
+
+        <div class="auth-copy">
+          <h1>Mulai dari<br />satu dompet.</h1>
+          <p>
+            Buat akun, tambahkan dompet pertama, lalu catat transaksi. Tidak
+            perlu spreadsheet dan tidak perlu menghitung saldo manual.
+          </p>
+          <ul class="auth-points">
+            <li>
+              <span aria-hidden="true">✓</span>Registrasi cepat dengan email dan
+              password.
+            </li>
+            <li>
+              <span aria-hidden="true">✓</span>Pilihan mata uang IDR dan USD.
+            </li>
+            <li>
+              <span aria-hidden="true">✓</span>Riwayat transaksi tersimpan rapi.
+            </li>
+          </ul>
+        </div>
+
+        <p class="auth-foot">
+          LKS Tingkat Kabupaten • Desember 2026 • Template HTML/CSS tanpa
+          framework
+        </p>
+      </section>
+
+      <section class="auth-panel" aria-labelledby="judul-daftar">
+        <div class="auth-card">
+          <h2 id="judul-daftar">Buat akun baru</h2>
+          <p class="auth-sub">
+            Isi data berikut untuk mulai menggunakan PintarMenabung.
+          </p>
+
+          <form action="#" method="post" novalidate>
+            <div class="field">
+              <label for="nama">Nama lengkap</label>
+              <input
+                id="nama"
+                name="nama"
+                type="text"
+                autocomplete="name"
+                placeholder="Contoh: Rani Pratama"
+                maxlength="255"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="nama@contoh.id"
+                required
+              />
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="password">Password</label>
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="new-password"
+                  placeholder="Minimal 6 karakter"
+                  minlength="6"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="konfirmasi">Konfirmasi password</label>
+                <input
+                  id="konfirmasi"
+                  name="konfirmasi"
+                  type="password"
+                  autocomplete="new-password"
+                  placeholder="Ulangi password"
+                  minlength="6"
+                  required
+                />
+              </div>
+            </div>
+
+            <p class="field-hint hint-tight">
+              Gunakan minimal 6 karakter. Password tidak boleh sama dengan
+              email.
+            </p>
+
+            <button class="btn btn--primary btn--block" type="submit">
+              Daftar
+            </button>
+          </form>
+
+          <p class="auth-switch">
+            Sudah punya akun? <a href="login.html">Masuk</a>
+          </p>
+          <p class="field-hint form-note">
+            Template statis: hubungkan formulir ke endpoint
+            <code>POST /api/auth/register</code> saat diimplementasikan.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

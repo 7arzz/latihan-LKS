@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: aquamarine;
+}
+
+.page.game.active {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.page.active {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  width: 500px;
+  height: 300px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.card.gameOver {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.inputbtn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+input {
+  width: 350px;
+  height: 30px;
+  border-radius: 10px;
+}
+
+button {
+  width: 350px;
+  height: 40px;
+  background-color: rgb(26, 118, 238);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: x-large;
+}
+
+li {
+  text-decoration: none;
+  list-style: none;
+}
+ul {
+  text-align: center;
+}
+
+.card.board {
+  height: 600px;
+}
+
+.card.leaderboard {
+  width: 250px;
+  height: 600px;
+}
+
+.card.countdown {
+  background-color: transparent;
+}
+
+.hole {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-color: brown;
+  border: 1px solid black;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.tikus {
+  width: 90px;
+  height: 140px;
+  background-color: black;
+  position: relative;
+  border-radius: 40px;
+  top: 150px;
+  transition: 0.2s ease-in-out;
+}
+
+.telinga {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: black;
+}
+
+.row.telinga {
+  gap: 50px;
+  position: relative;
+  top: 0;
+}
+
+.tikus.muncul {
+  top: 30px;
+  transition: 0.2s ease-in-out;
+}
+
+.mata {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: white;
+  margin-top: 40px;
+}
+
+.hidung {
+  width: 10px;
+  height: 10px;
+  background-color: pink;
+  border-radius: 50%;
+  position: relative;
+  left: 40px;
+  top: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.infoBox {
+  width: 150px;
+  height: 50px;
+  background-color: gray;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+}
+.topBoard {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 50px;
+  opacity: 70%;
+}

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deepseek - pukul tikus</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="page active page-login" id="login">
+      <div class="card card-login">
+        <h1>Pukul Tikus</h1>
+        <p style="font-size: large">Masukkan nama untuk masuk ke game</p>
+        <input
+          type="text"
+          id="inputNama"
+          placeholder="masukkan nama"
+          style="
+            width: 400px;
+            height: 50px;
+            text-align: center;
+            font-size: large;
+            border-radius: 5px;
+            border: 1px gray solid;
+          "
+        />
+        <button id="btnLogin" class="btn" onclick="login()">Login</button>
+      </div>
+    </section>
+
+    <section class="page page-instruksi" id="instruksi">
+      <div
+        class="card card-instruksi"
+        style="width: auto; height: auto; padding: 3%"
+      >
+        <h1 style="font-size: xx-large">Petunjuk permainan</h1>
+        <ul>
+          <li class="list petunjuk">
+            Tikus akan muncul secara acak dari salah satu lobang.
+          </li>
+          <li class="list petunjuk">
+            Klik tikus untuk memukulnya sebelum tikus bersembunyi.
+          </li>
+          <li class="list petunjuk">
+            Setiap tikus yang berhasil dipukul mendapat 10 poin.
+          </li>
+          <li class="list petunjuk">
+            Kamu punya waktu 30 detik untuk mengumpulkan skor sebanyak mungkin.
+          </li>
+          <li class="list">Skor tertinggi akan tersimpan di Leaderboard.</li>
+        </ul>
+
+        <h3>halo, <span class="nama-player">nama</span></h3>
+        <button class="btn btn-mulai" onclick="countdown()">
+          Siap Bermain
+        </button>
+      </div>
+    </section>
+
+    <section class="page" id="countdown">
+      <div class="card">
+        <h1>Bersiaplah</h1>
+        <div class="countdown-number" style="font-size: 100px">3</div>
+      </div>
+    </section>
+
+    <section class="page page-game" id="page-game">
+      <div class="card game" style="justify-content: space-between">
+        <div class="game-area">
+          <div class="game-header">
+            <div class="info-box">
+              <span class="info-label">Pemain :</span> <br />
+              <span id="game-player-name" class="info-value">-</span>
+            </div>
+            <div class="info-box">
+              <span class="info-label">Skor :</span> <br />
+              <span id="game-score" class="info-value score-value">0</span>
+            </div>
+            <div class="info-box">
+              <span class="info-label">Waktu :</span> <br />
+              <span id="game-time" class="info-value time-value">30</span>
+            </div>
+          </div>
+          <div id="board" class="board">
+            <div class="hole">
+              <div class="tikus">
+                <div class="garis-mata">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus">
+                <div class="garis-mata">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus">
+                <div class="garis-mata">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus">
+                <div class="garis-mata">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus">
+                <div class="garis-mata">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus">
+                <div class="garis-mata">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus">
+                <div class="garis-mata">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus">
+                <div class="garis-mata">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus">
+                <div class="garis-mata">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card leaderboard">
+        <h2>Leaderboard</h2>
+        <ol id="leaderboard-list" class="leaderboard-list">
+          <li class="empty-leaderboard">Belum ada skor</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="page-gameover" class="page">
+      <div class="card gameover-card">
+        <h1>Waktu Habis!</h1>
+        <p class="final-score-text">
+          Skor akhir <strong><span id="final-player-name">Pemain</span></strong
+          >:
+        </p>
+        <div id="final-score" class="final-score">0</div>
+        <div id="new-record" class="new-record hidden">Rekor Baru!</div>
+        <button
+          id="btn-play-again"
+          class="btn btn-primary"
+          onclick="resetGame()"
+        >
+          Main Lagi
+        </button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

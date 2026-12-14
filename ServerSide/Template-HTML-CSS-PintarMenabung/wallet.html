@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dompet Utama — PintarMenabung</title>
+    <meta
+      name="description"
+      content="Template halaman detail dompet aplikasi PintarMenabung tanpa framework."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigasi aplikasi">
+        <a class="brand" href="overview.html" aria-label="PintarMenabung">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>PintarMenabung</span>
+        </a>
+
+        <nav class="sidebar-nav" aria-label="Menu utama">
+          <a href="overview.html"
+            ><span class="nav-icon" aria-hidden="true">▦</span>Overview</a
+          >
+          <a href="wallet.html" aria-current="page"
+            ><span class="nav-icon" aria-hidden="true">◫</span>Dompet</a
+          >
+          <a href="#transaksi"
+            ><span class="nav-icon" aria-hidden="true">↕</span>Transaksi</a
+          >
+          <span class="nav-disabled"
+            ><span class="nav-icon" aria-hidden="true">◔</span>Laporan</span
+          >
+        </nav>
+
+        <div class="sidebar-user">
+          <span class="avatar" aria-hidden="true">RP</span>
+          <div><strong>Rani Pratama</strong><small>rani@contoh.id</small></div>
+        </div>
+      </aside>
+
+      <main class="main" id="konten">
+        <div class="topbar">
+          <p class="mb-0">
+            <a class="back-link mb-0" href="overview.html">← Overview</a>
+          </p>
+          <div class="topbar-actions">
+            <span class="user-chip"
+              ><span class="avatar" aria-hidden="true">RP</span>Rani</span
+            >
+            <a class="btn btn--ghost btn--sm" href="login.html">Keluar</a>
+          </div>
+        </div>
+
+        <header class="page-head">
+          <div>
+            <span class="badge badge--idr">IDR</span>
+            <h1 class="mt-2">Dompet Utama</h1>
+            <p>
+              Saldo saat ini:
+              <strong class="balance-strong">Rp 6.300.000</strong>
+            </p>
+          </div>
+          <div class="page-actions">
+            <button class="btn" type="button" aria-haspopup="dialog">
+              Edit
+            </button>
+            <button class="btn" type="button" aria-haspopup="dialog">
+              Transfer
+            </button>
+            <button
+              class="btn btn--danger"
+              type="button"
+              aria-haspopup="dialog"
+            >
+              Hapus
+            </button>
+          </div>
+        </header>
+
+        <section class="summary-grid" aria-label="Ringkasan dompet">
+          <article class="summary">
+            <span class="summary-label">Pemasukan bulan ini</span>
+            <strong class="summary-value">Rp 5.000.000</strong>
+            <span class="summary-meta">2 transaksi</span>
+          </article>
+          <article class="summary summary--teal">
+            <span class="summary-label">Pengeluaran bulan ini</span>
+            <strong class="summary-value">Rp 2.150.000</strong>
+            <span class="summary-meta">10 transaksi</span>
+          </article>
+          <article class="summary">
+            <span class="summary-label">Selisih bulan ini</span>
+            <strong class="summary-value">Rp 2.850.000</strong>
+            <span class="summary-meta">Arus kas bersih</span>
+          </article>
+        </section>
+
+        <section class="card card--gap" aria-labelledby="judul-chart">
+          <div class="card-head">
+            <div>
+              <h2 id="judul-chart">Pengeluaran per kategori</h2>
+              <p>Desember 2026 • total Rp 2.150.000</p>
+            </div>
+            <form
+              class="filter-bar"
+              action="#"
+              method="get"
+              aria-label="Filter periode"
+            >
+              <div class="field">
+                <label for="bulan">Bulan</label>
+                <select id="bulan" name="month">
+                  <option value="12" selected>Desember</option>
+                  <option value="11">November</option>
+                  <option value="10">Oktober</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="tahun">Tahun</label>
+                <select id="tahun" name="year">
+                  <option value="2026" selected>2026</option>
+                  <option value="2025">2025</option>
+                </select>
+              </div>
+              <button class="btn btn--sm" type="submit">Terapkan</button>
+            </form>
+          </div>
+
+          <div
+            class="chart"
+            role="img"
+            aria-label="Pengeluaran Desember: Makanan 42 persen, Transportasi 26 persen, Belanja 18 persen, Tagihan 10 persen, Hiburan 4 persen."
+          >
+            <div class="chart-bar">
+              <b>42%</b
+              ><span
+                style="
+                  --bar: 42%;
+                  background: linear-gradient(180deg, #fb923c, #f97316);
+                "
+              ></span>
+            </div>
+            <div class="chart-bar">
+              <b>26%</b
+              ><span
+                style="
+                  --bar: 26%;
+                  background: linear-gradient(180deg, #5eead4, #0f766e);
+                "
+              ></span>
+            </div>
+            <div class="chart-bar">
+              <b>18%</b
+              ><span
+                style="
+                  --bar: 18%;
+                  background: linear-gradient(180deg, #93c5fd, #2563eb);
+                "
+              ></span>
+            </div>
+            <div class="chart-bar">
+              <b>10%</b
+              ><span
+                style="
+                  --bar: 10%;
+                  background: linear-gradient(180deg, #c4b5fd, #7c3aed);
+                "
+              ></span>
+            </div>
+            <div class="chart-bar">
+              <b>4%</b
+              ><span
+                style="
+                  --bar: 4%;
+                  background: linear-gradient(180deg, #fda4af, #e11d48);
+                "
+              ></span>
+            </div>
+          </div>
+          <div class="chart-labels" aria-hidden="true">
+            <span>Makanan</span><span>Transportasi</span><span>Belanja</span
+            ><span>Tagihan</span><span>Hiburan</span>
+          </div>
+          <p class="visually-hidden">
+            Makanan 42 persen, Transportasi 26 persen, Belanja 18 persen,
+            Tagihan 10 persen, Hiburan 4 persen.
+          </p>
+        </section>
+
+        <section class="card" id="transaksi" aria-labelledby="judul-riwayat">
+          <div class="card-head">
+            <div>
+              <h2 id="judul-riwayat">Riwayat transaksi</h2>
+              <p>
+                Klik dua kali baris untuk menghapus transaksi pada implementasi
+                React.
+              </p>
+            </div>
+            <button
+              class="btn btn--primary btn--sm"
+              type="button"
+              aria-haspopup="dialog"
+            >
+              Tambah transaksi
+            </button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="table table--stack">
+              <thead>
+                <tr>
+                  <th>Tanggal</th>
+                  <th>Keterangan</th>
+                  <th>Kategori</th>
+                  <th>Jumlah</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Tanggal">2026-12-02</td>
+                  <td data-label="Keterangan">Gaji bulan Desember</td>
+                  <td data-label="Kategori">
+                    <span class="badge badge--in">Pemasukan</span>
+                  </td>
+                  <td class="num money-in" data-label="Jumlah">
+                    + Rp 5.000.000
+                  </td>
+                  <td data-label="Aksi">
+                    <button class="btn btn--danger btn--sm" type="button">
+                      Hapus
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Tanggal">2026-12-02</td>
+                  <td data-label="Keterangan">Makan siang</td>
+                  <td data-label="Kategori">
+                    <span class="badge badge--out">Makanan</span>
+                  </td>
+                  <td class="num money-out" data-label="Jumlah">− Rp 45.000</td>
+                  <td data-label="Aksi">
+                    <button class="btn btn--danger btn--sm" type="button">
+                      Hapus
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Tanggal">2026-12-01</td>
+                  <td data-label="Keterangan">Ojek ke kantor</td>
+                  <td data-label="Kategori">
+                    <span class="badge badge--out">Transportasi</span>
+                  </td>
+                  <td class="num money-out" data-label="Jumlah">− Rp 28.000</td>
+                  <td data-label="Aksi">
+                    <button class="btn btn--danger btn--sm" type="button">
+                      Hapus
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Tanggal">2026-11-30</td>
+                  <td data-label="Keterangan">Belanja bulanan</td>
+                  <td data-label="Kategori">
+                    <span class="badge badge--out">Belanja</span>
+                  </td>
+                  <td class="num money-out" data-label="Jumlah">
+                    − Rp 320.000
+                  </td>
+                  <td data-label="Aksi">
+                    <button class="btn btn--danger btn--sm" type="button">
+                      Hapus
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Tanggal">2026-11-29</td>
+                  <td data-label="Keterangan">Bonus proyek</td>
+                  <td data-label="Kategori">
+                    <span class="badge badge--in">Pemasukan</span>
+                  </td>
+                  <td class="num money-in" data-label="Jumlah">+ Rp 200.000</td>
+                  <td data-label="Aksi">
+                    <button class="btn btn--danger btn--sm" type="button">
+                      Hapus
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Tanggal">2026-11-28</td>
+                  <td data-label="Keterangan">Tagihan internet</td>
+                  <td data-label="Kategori">
+                    <span class="badge badge--out">Tagihan</span>
+                  </td>
+                  <td class="num money-out" data-label="Jumlah">
+                    − Rp 350.000
+                  </td>
+                  <td data-label="Aksi">
+                    <button class="btn btn--danger btn--sm" type="button">
+                      Hapus
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Modal: Transfer. Hapus atribut hidden untuk melihat tampilannya. -->
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-transfer-judul"
+      hidden
+    >
+      <div class="modal-card">
+        <div class="modal-head">
+          <div>
+            <h2 id="modal-transfer-judul">Transfer antar-dompet</h2>
+            <p>Dua transaksi akan dibuat: keluar dan masuk.</p>
+          </div>
+          <button class="icon-button" type="button" aria-label="Tutup">
+            ×
+          </button>
+        </div>
+        <form action="#" method="post">
+          <div class="field">
+            <label for="dari">Dari dompet</label>
+            <select id="dari" name="from_wallet_id" required>
+              <option selected>Dompet Utama — Rp 6.300.000</option>
+              <option>Tabungan — Rp 1.850.000</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ke">Ke dompet</label>
+            <select id="ke" name="to_wallet_id" required>
+              <option>Tabungan — Rp 1.850.000</option>
+              <option>Dompet Utama — Rp 6.300.000</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="nominal">Nominal</label>
+            <input
+              id="nominal"
+              name="amount"
+              type="number"
+              min="1"
+              step="1"
+              placeholder="250000"
+              required
+            />
+          </div>
+          <div class="modal-actions">
+            <button class="btn" type="button">Batal</button>
+            <button class="btn btn--primary" type="submit">Transfer</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal: Edit dompet. Hapus atribut hidden untuk melihat tampilannya. -->
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-edit-judul"
+      hidden
+    >
+      <div class="modal-card">
+        <div class="modal-head">
+          <div>
+            <h2 id="modal-edit-judul">Edit dompet</h2>
+            <p>Kosongkan nama untuk menghapus dompet beserta transaksinya.</p>
+          </div>
+          <button class="icon-button" type="button" aria-label="Tutup">
+            ×
+          </button>
+        </div>
+        <form action="#" method="post">
+          <div class="field">
+            <label for="edit-nama">Nama dompet</label>
+            <input
+              id="edit-nama"
+              name="nama"
+              type="text"
+              value="Dompet Utama"
+              maxlength="255"
+            />
+          </div>
+          <div class="modal-actions">
+            <button class="btn" type="button">Batal</button>
+            <button class="btn btn--primary" type="submit">
+              Simpan perubahan
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal: Tambah transaksi. Hapus atribut hidden untuk melihat tampilannya. -->
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-tambah-transaksi-judul"
+      hidden
+    >
+      <div class="modal-card">
+        <div class="modal-head">
+          <div>
+            <h2 id="modal-tambah-transaksi-judul">Tambah transaksi</h2>
+            <p>Catat transaksi pada Dompet Utama.</p>
+          </div>
+          <button class="icon-button" type="button" aria-label="Tutup">
+            ×
+          </button>
+        </div>
+        <form action="#" method="post">
+          <div class="field">
+            <label for="kategori-detail">Kategori</label>
+            <select id="kategori-detail" name="category_id" required>
+              <option>Makanan</option>
+              <option>Transportasi</option>
+              <option>Belanja</option>
+              <option>Tagihan</option>
+              <option>Hiburan</option>
+              <option>Gaji</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="jumlah-detail">Jumlah</label>
+              <input
+                id="jumlah-detail"
+                name="amount"
+                type="number"
+                min="1"
+                step="1"
+                placeholder="50000"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="tanggal-detail">Tanggal</label>
+              <input
+                id="tanggal-detail"
+                name="date"
+                type="date"
+                value="2026-12-02"
+                required
+              />
+            </div>
+          </div>
+          <div class="field">
+            <label for="catatan-detail"
+              >Catatan <span class="muted">(opsional)</span></label
+            >
+            <textarea
+              id="catatan-detail"
+              name="note"
+              maxlength="255"
+              placeholder="Tambahkan keterangan singkat"
+            ></textarea>
+          </div>
+          <div class="modal-actions">
+            <button class="btn" type="button">Batal</button>
+            <button class="btn btn--primary" type="submit">
+              Simpan transaksi
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

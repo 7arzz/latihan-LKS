@@ -1,0 +1,45 @@
+<?php
+
+namespace {{ namespace }};
+
+use {{ namespacedModel }};
+use {{ rootNamespace }}Http\Controllers\Controller;
+use Illuminate\Http\Request;
+
+class {{ class }} extends Controller
+{
+    public function index()
+    {
+        return response()->json({{ model }}::latest()->get());
+    }
+
+    public function store(Request $request)
+    {
+        ${{ modelVariable }} = {{ model }}::create(
+            $request->only((new {{ model }})->getFillable())
+        );
+
+        return response()->json(${{ modelVariable }}, 201);
+    }
+
+    public function show({{ model }} ${{ modelVariable }})
+    {
+        return response()->json(${{ modelVariable }});
+    }
+
+    public function update(Request $request, {{ model }} ${{ modelVariable }})
+    {
+        ${{ modelVariable }}->update(
+            $request->only(${{ modelVariable }}->getFillable())
+        );
+
+        return response()->json(${{ modelVariable }});
+    }
+
+    public function destroy({{ model }} ${{ modelVariable }})
+    {
+        ${{ modelVariable }}->delete();
+
+        return response()->json(null, 204);
+    }
+}

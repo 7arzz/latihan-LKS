@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 40px;
+  color: #93613f;
+}
+
+.page.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #66b544;
+}
+
+.page {
+  display: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  height: 200px;
+  min-height: 70%;
+  border-radius: 15px;
+  background-color: #fff4d6;
+  padding: 8% 5%;
+  border: 10px solid #8d5a2b;
+  border-radius: 5%;
+  text-align: center;
+  align-items: center;
+}
+.tikus.login {
+  position: relative;
+  bottom: 90px;
+  width: 100px;
+  height: 100px;
+  background-color: #8d5a2b;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: -10vh;
+  gap: 5px;
+}
+
+.btn {
+  width: 400px;
+  height: 50px;
+  flex-shrink: 0;
+  font-size: 20px;
+  background-color: #3f8a2b;
+  color: white;
+  margin-top: 10px;
+  border: #2c581f 2px solid;
+  border-radius: 10px;
+  box-shadow: 0 10px 0 #2c581f;
+}
+
+input {
+  width: 400px;
+  height: 50px;
+  font-size: larger;
+  text-align: center;
+  border-radius: 10px;
+  border: #8d5a2b 3px solid;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  text-align: justify;
+  gap: 5px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.box {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  background-color: white;
+  border: #93613f 1px solid;
+  padding: 2%;
+  border-radius: 10px;
+  width: 450px;
+  text-align: start;
+}
+
+.lingkaran {
+  position: relative;
+  top: 15px;
+
+  width: 30px;
+  height: 30px;
+
+  background-color: #3f8a2b;
+  border: #8d5a2b 1px solid;
+  border-radius: 50%;
+
+  flex-shrink: 0;
+}
+
+.card.instruksi {
+  height: auto;
+  padding: 2% 6%;
+}
+
+.rowbtn {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.btn.instruksi {
+  width: 190px;
+}
+
+.btn.instruksi.gantiNama {
+  background-color: #93613f;
+  box-shadow: 0 8px 0 #5a3b1e;
+}

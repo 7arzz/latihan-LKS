@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>latihan 1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="page active" id="login">
+      <div class="card">
+        <h1>pukul tikus</h1>
+        <p>masukkan nama untuk masuk ke game</p>
+        <div class="inputbtn">
+          <input type="text" name="nama" id="inputNama" />
+          <button onclick="login()">masuk</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="instruksi" class="page">
+      <div class="card">
+        <h1>Instruksi</h1>
+        <ul>
+          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+        </ul>
+
+        <p>selamat datang <span class="namaPlayer">player</span></p>
+        <div class="inputbtn">
+          <button onclick="countdown()">masuk ke game</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="countdown" class="page">
+      <div class="card countdown">
+        <h1>Permainan akan dimulai dalam</h1>
+        <h1 id="numberCountdown" style="font-size: 100px">3</h1>
+      </div>
+    </section>
+
+    <section id="game" class="page game">
+      <div class="card board">
+        <div class="topBoard">
+          <div class="infoBox">
+            <span>nama :</span> <br />
+            <span class="namaPlayer">NamaPlayer</span>
+          </div>
+          <div class="infoBox">
+            <span>Score :</span> <br />
+            <span id="score"> 0 </span>
+          </div>
+          <div class="infoBox">
+            <span> Waktu </span> <br />
+            <span id="waktu"> 0 </span>
+          </div>
+        </div>
+        <div class="bottomBoard">
+          <div class="row">
+            <div class="hole">
+              <div class="tikus" onclick="pukulTikus()">
+                <div class="row">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus" onclick="pukulTikus()">
+                <div class="row">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus" onclick="pukulTikus()">
+                <div class="row">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="hole">
+              <div class="tikus" onclick="pukulTikus()">
+                <div class="row">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus" onclick="pukulTikus()">
+                <div class="row">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus" onclick="pukulTikus()">
+                <div class="row telinga">
+                  <div class="telinga"></div>
+                  <div class="teliga"></div>
+                </div>
+                <div class="row">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="hole">
+              <div class="tikus" onclick="pukulTikus()">
+                <div class="row">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus" onclick="pukulTikus()">
+                <div class="row">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+            <div class="hole">
+              <div class="tikus" onclick="pukulTikus()">
+                <div class="row">
+                  <div class="mata"></div>
+                  <div class="mata"></div>
+                </div>
+                <div class="hidung"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card leaderboard"></div>
+    </section>
+
+    <section id="gameOver" class="page">
+      <div class="card gameOver">
+        <h1>waktu habis <span class="namaPlayer"> namaPlayer</span></h1>
+
+        <h3>Score kamu</h3>
+        <span class="score">0</span>
+
+        <button onclick="resetGame()">Main Lagi</button>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>

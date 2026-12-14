@@ -1,0 +1,157 @@
+:root {
+  --primary-red: #e85d4a;
+  --secondary-red: #bc3d32;
+  --primary-white: #fffdf9;
+  --secondary-white: #f2d6d1;
+}
+
+body {
+  width: 700px;
+  height: 700px;
+  margin: 0 auto;
+  overflow: hidden;
+  background-color: bisque;
+}
+
+a {
+  text-decoration: none;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  width: 700px;
+  height: 700px;
+  background: linear-gradient(to right, #ffeecb, #deeade);
+}
+
+#textTitle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  flex-direction: column;
+}
+
+#logo {
+  font-size: 100px;
+}
+
+.title {
+  font-size: 70px;
+  color: var(--secondary-red);
+  margin: 0;
+}
+
+#rekorText {
+  color: var(--secondary-red);
+}
+
+.button {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+.btn {
+  width: 400px;
+  height: 50px;
+  border-radius: 50px;
+  border: none;
+  font-size: 15px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn.red {
+  background-color: var(--primary-red);
+  box-shadow: 0 5px 0 var(--secondary-red);
+  color: white;
+}
+
+.btn.white {
+  background-color: var(--white);
+  border: 2px solid var(--secondary-white);
+  color: var(--secondary-red);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+label {
+  position: relative;
+  left: -80px;
+  color: gray;
+  font-size: 15px;
+}
+
+input {
+  width: 400px;
+  height: 30px;
+  border-radius: 10px;
+  border: 1px solid cyan;
+}
+
+.row {
+  display: flex;
+  justify-self: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.infoBox {
+  width: 200px;
+  height: 60px;
+  box-shadow: 0 5px 10px black;
+  border-radius: 20px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.info {
+  margin-bottom: 50px;
+}
+
+.hole {
+  width: 100px;
+  height: 100px;
+  border: 2px solid var(--secondary-red);
+  border-radius: 50%;
+  background-color: rgb(68, 29, 29);
+  margin: 8px;
+  overflow: hidden;
+}
+
+.mouse {
+  position: relative;
+  font-size: 50px;
+  bottom: -100px;
+  transition: ease 0.3s;
+}
+
+.mouse.action {
+  bottom: 0;
+}
+
+.gameScreen {
+  background-color: green;
+  border: 10px solid rgb(22, 68, 22);
+  border-radius: 10px;
+}

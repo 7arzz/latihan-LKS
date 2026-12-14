@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="page" id="player">
+      <a
+        href="../latihan3/index.html"
+        style="color: gray; position: relative; top: -180px; right: 300px"
+        >⬅️ kembali</a
+      >
+      <h3 style="color: #bc3d32">langkah 1 dari 3</h3>
+
+      <h1 id="title">Nama Pemain</h1>
+      <p style="color: gray">Masukkan namamu, Nama ini di papan peringkat</p>
+
+      <form action="">
+        <label for="">Nama Pemain (maksimal 15 karakter)</label>
+        <input
+          type="text"
+          required
+          max="15"
+          min="3"
+          id="inputNama"
+          placeholder="Contoh : Budi"
+        />
+      </form>
+
+      <a class="btn red" onclick="simpanNama()">Lanjut ke hitung mundur</a>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

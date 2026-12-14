@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>latihan 4</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+      <h3 class="subtitle">Game Mini Offline</h3>
+      <h1 class="title">Pukul Tikus!</h1>
+      <p class="subtitle2">
+        Pukul tikus, taklukkan skor, taklukkan papan peringkat
+      </p>
+      <div class="logo">🐭</div>
+      <div class="row">
+        <button class="btn red" onclick="pindahPage('player.html')">
+          Mainkan
+        </button>
+        <button class="btn white" onclick="pindahPage('leaderboard.html')">
+          Papan Peringkat
+        </button>
+      </div>
+
+      <p>
+        Rekor Tertinggi :
+        <span id="rekorTertinggi" style="color: var(--secondary-red)"
+          >Belum Ada</span
+        >
+      </p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
